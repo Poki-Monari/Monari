@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monari – Download for Windows and Android</title>
+<meta name="description" content="Collect monsters, match tiles and battle. Download Monari free for Windows and Android.">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17132e;--cream:#fbeedd;--gold:#f4b54a;--sky:#3f8fe0;--grass:#4f9e3a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:500 18px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+h1,h2,h3,.btn{font-family:'Lilita One',Impact,sans-serif;font-weight:400;line-height:1.15}
+.wrap{width:min(1080px,92%);margin:auto}
+.hero{position:relative;overflow:hidden;min-height:640px;padding:48px 0 150px;background:linear-gradient(#2f6fd0,#8fd0ff 75%)}
+.hero.art{background:url(hero.jpg) center/cover}
+.hill{position:absolute;left:-20%;right:-20%;bottom:-190px;height:330px;border-radius:50% 50% 0 0;background:var(--grass);border-top:6px solid var(--ink)}
+.hill.back{left:25%;right:-45%;bottom:-120px;background:#2f7040}
+.art .hill{display:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.logo{width:100%;max-width:560px;filter:drop-shadow(0 8px 0 #17132e55)}
+.card{background:#17132ee8;color:var(--cream);padding:28px;border-radius:20px 4px;border:3px solid var(--gold)}
+h1{font-size:clamp(1.8rem,3.5vw,2.5rem);margin-bottom:12px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0 10px}
+.btn{display:inline-block;font-size:1.25rem;padding:14px 24px;border-radius:12px;background:var(--gold);color:var(--ink);text-decoration:none;box-shadow:0 5px 0 #a8671f}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #a8671f}
+.btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+small{font-size:.85rem}
+.mascot{max-width:100%;max-height:420px;justify-self:center;grid-column:1/-1}
+section{padding:72px 0}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:28px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.three h3{font-size:1.6rem;border-bottom:5px solid var(--gold);padding-bottom:6px;margin-bottom:12px}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.shot{aspect-ratio:16/9;border:5px solid #fff;border-radius:8px;box-shadow:0 6px 18px #17132e33;background:#d9cdbc;display:grid;place-items:center;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover}
+.help{background:var(--ink);color:var(--cream)}
+.help h3{color:var(--gold);margin-bottom:10px;font-size:1.5rem}
+.help .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+ol{padding-left:22px}
+footer{text-align:center;padding:24px}
+@media(max-width:760px){.hero .wrap,.three,.shots,.help .cols{grid-template-columns:1fr}.hero{text-align:center}.btns{justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hill back"></div><div class="hill"></div>
+  <div class="wrap">
+    <img class="logo" src="logo.png" alt="Monari">
+    <div class="card">
+      <h1>Your monster team is waiting</h1>
+      <p>Collect monsters, match tiles to unleash their skills, and battle your way to the top.</p>
+      <div class="btns">
+        <a class="btn" href="https://github.com/HuyDo-0704/Monari/releases/latest/download/Monari-Windows.zip">Download for Windows</a>
+        <a class="btn" href="https://github.com/HuyDo-0704/Monari/releases/latest/download/Monari-Android.apk">Download for Android</a>
+      </div>
+      <small>Free to download. <a href="#install" style="color:var(--gold)">How to install</a></small>
+    </div>
+    <img class="mascot" src="mascot.png" alt="A Monari monster" onerror="this.remove()">
+  </div>
+</header>
+<main>
+<section class="wrap">
+  <h2>Collect, train and battle</h2>
+  <div class="three">
+    <div><h3>Collect</h3><p>Win stages to catch new monsters and build a team that fits your style.</p></div>
+    <div><h3>Train</h3><p>Grow your favorites and evolve them into stronger forms.</p></div>
+    <div><h3>Battle</h3><p>Plan your matches, charge up skills and take down rival teams.</p></div>
+  </div>
+</section>
+<section class="wrap" style="padding-top:0">
+  <h2>Screenshots from the game</h2>
+  <div class="shots">
+    <div class="shot"><img src="screenshot1.png" alt="Gameplay screenshot 1" onerror="this.replaceWith('Screenshot 1')"></div>
+    <div class="shot"><img src="screenshot2.png" alt="Gameplay screenshot 2" onerror="this.replaceWith('Screenshot 2')"></div>
+    <div class="shot"><img src="screenshot3.png" alt="Gameplay screenshot 3" onerror="this.replaceWith('Screenshot 3')"></div>
+    <div class="shot"><img src="screenshot4.png" alt="Gameplay screenshot 4" onerror="this.replaceWith('Screenshot 4')"></div>
+  </div>
+</section>
+<section class="help" id="install">
+  <div class="wrap">
+    <h2>How to install</h2>
+    <div class="cols">
+      <div><h3>Windows</h3><ol><li>Download the ZIP file.</li><li>Right-click it and choose Extract All.</li><li>Open the folder and run the game’s .exe file.</li><li>If Windows SmartScreen appears, choose More info, then Run anyway.</li></ol></div>
+      <div><h3>Android</h3><ol><li>Download the APK file on your phone.</li><li>Open it.</li><li>If asked, allow your browser to install unknown apps.</li><li>Tap Install, then open Monari.</li></ol></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><a href="#top">Back to download</a><br>© 2027 Monari</footer>
+<script>
+var i=new Image();i.onload=function(){document.querySelector('.hero').classList.add('art')};i.src='hero.jpg';
+</script>
+</body>
+</html>
